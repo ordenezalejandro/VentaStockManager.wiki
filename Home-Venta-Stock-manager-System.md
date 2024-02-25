@@ -1,4 +1,4 @@
-# VentaStockManager
+
 
 ## Indice
 * Descripcion`https://github.com/ordenezalejandro/VentaStockManager/wiki/Descripcion`
