@@ -6,7 +6,7 @@
 > - [Inicial](https://github.com/ordenezalejandro/VentaStockManager/wiki/Etapas#Retroalimentacion)
 > - [Retroalimentacion](https://github.com/ordenezalejandro/VentaStockManager/wiki/Etapas#Produccion)
 > - [Produccion](https://github.com/ordenezalejandro/VentaStockManager/wiki/Etapas#Produccion)
-* Casos de usos:
-> - [Osvaldo Entra al sistema](https://github.com/ordenezalejandro/VentaStockManager/wiki/Caso-de-Usos)
+* [Casos de usos]:
+> - [Osvaldo Entra al sistema](https://github.com/ordenezalejandro/VentaStockManager/wiki/Caso-de-Usos#Osvaldo Entra al sistema)
 * Arquitectura
 * Deploying
