@@ -4,5 +4,5 @@
 - Cargar un cliente
 - Cancelar un cliente:
 - Actualizar stock
-* Nota: Esto debemos consultar a osvaldo que cosa quieren que se haga  
+* _Nota_ : Esto debemos consultar a osvaldo que cosa quieren que se haga  
 
