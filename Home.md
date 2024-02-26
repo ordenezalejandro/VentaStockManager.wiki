@@ -16,8 +16,8 @@
 >> - [Compra](https://github.com/ordenezalejandro/VentaStockManager/wiki/Pedido)
 >> - [Notification](https://github.com/ordenezalejandro/VentaStockManager/wiki/Pedido)
 >> - [Venta](https://github.com/ordenezalejandro/VentaStockManager/wiki/Venta)
-> - [Stock](https://github.com/ordenezalejandro/VentaStockManager/wiki/Stock)
-> - [Administrador](https://github.com/ordenezalejandro/VentaStockManager/wiki/Administrador)
-> - [Reportes](https://github.com/ordenezalejandro/VentaStockManager/wiki/Reportes)
+>> - [Stock](https://github.com/ordenezalejandro/VentaStockManager/wiki/Stock)
+>> - [Administrador](https://github.com/ordenezalejandro/VentaStockManager/wiki/Administrador)
+>> - [Reportes](https://github.com/ordenezalejandro/VentaStockManager/wiki/Reportes)
 
 * [Deploying](https://github.com/ordenezalejandro/VentaStockManager/wiki/Deploying)
