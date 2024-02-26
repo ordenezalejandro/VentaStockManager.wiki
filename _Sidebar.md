@@ -1,4 +1,4 @@
-## [Indice](https://github.com/ordenezalejandro/VentaStockManager/wiki/Indice)
+## [Indice](https://github.com/ordenezalejandro/VentaStockManager/wiki)
 * [Description](https://github.com/ordenezalejandro/VentaStockManager/wiki/Descripcion)
 * [Etapas](https://github.com/ordenezalejandro/VentaStockManager/wiki/Etapas#Inicial)
 > - [Inicial](https://github.com/ordenezalejandro/VentaStockManager/wiki/Etapas#Retroalimentacion)
