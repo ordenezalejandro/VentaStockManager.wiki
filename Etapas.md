@@ -1,7 +1,7 @@
 # Etapas
-## [Inicial] (https://github.com/ordenezalejandro/VentaStockManager/wiki/Inicial)
+## Inicial 
 - En esta etapa crearemos el proyecto localmente con datos reales y haremos una demo. 
-## [Retroalimentacion](https://github.com/ordenezalejandro/VentaStockManager/wiki/Retroalimentacion)
+## Retroalimentacion 
 - En esta etapa haremos los cambios pedido o sugerido de osvaldo
-## [Produccion](https://github.com/ordenezalejandro/VentaStockManager/wiki/Produccion)
+## Produccion
 - En esta etapa lo publicaremos y lo dejeremos en uso para los usuarios
