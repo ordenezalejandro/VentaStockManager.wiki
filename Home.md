@@ -1,6 +1,6 @@
 
 
-## Indice
+## [Indice](https://github.com/ordenezalejandro/VentaStockManager/wiki/Indice)
 * [Description](https://github.com/ordenezalejandro/VentaStockManager/wiki/Descripcion)
 * [Etapas](https://github.com/ordenezalejandro/VentaStockManager/wiki/Etapas)
 > - [Inicial](https://github.com/ordenezalejandro/VentaStockManager/wiki/Inicial)
