@@ -9,7 +9,7 @@
 * [Casos de usos](https://github.com/ordenezalejandro/VentaStockManager/wiki/Caso-de-Usos)
 > - [Osvaldo entra al sistema](https://github.com/ordenezalejandro/VentaStockManager/wiki/Caso-de-Usos#osvaldo-entra-al-sistema)
 * [Arquitectura](https://github.com/ordenezalejandro/VentaStockManager/wiki/Arquitectura)
-* Base de datos
+> - Base de datos
 > - Apps de django:
 >> - [Cliente](https://github.com/ordenezalejandro/VentaStockManager/wiki/Clientes)
 >> - [Vendedor](https://github.com/ordenezalejandro/VentaStockManager/wiki/Vendedor)
