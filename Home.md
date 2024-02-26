@@ -9,6 +9,16 @@
 * [Casos de usos](https://github.com/ordenezalejandro/VentaStockManager/wiki/Caso-de-Usos)
 > - [Osvaldo entra al sistema](https://github.com/ordenezalejandro/VentaStockManager/wiki/Caso-de-Usos#osvaldo-entra-al-sistema)
 * [Arquitectura](https://github.com/ordenezalejandro/VentaStockManager/wiki/Arquitectura)
+ - [Codigo](https://github.com/ordenezalejandro/VentaStockManager/wiki/Codigo) 
+>> - [Estilo](https://blogs.upm.es/estudiaciencia/pep-8-la-guia-de-estilo-para-python/) Pep8
+>> - [Autoformateo](https://ellibrodepython.com/python-pep8)  Black, autopep8
+>> - [Linter](https://pylint.readthedocs.io/en/stable/tutorial.html) pylint
+ > - El proyecto sera un proyecto en django 
+ > - La base de datos sera en postrgress y sera conectada por django
+ > - [Roles](https://tech-blog.rocks/posts/sistema-de-permisos-en-django/) tendremos 3 roles. que lo implementaremos usando grupos
+>> - Propietario
+>> - Cliente
+>> - Vendedor
 > - Base de datos
 > - Apps de django:
 >> - [Cliente](https://github.com/ordenezalejandro/VentaStockManager/wiki/Clientes)
