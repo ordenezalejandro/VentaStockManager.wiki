@@ -1,0 +1,1 @@
+Scenario:  El vendedor carga un producto para vender, si la cantidad comprada es mayor que el numero de minorista deberia pasar el precio minorista. 
