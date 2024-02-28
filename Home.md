@@ -8,6 +8,9 @@
 > - [Produccion](https://github.com/ordenezalejandro/VentaStockManager/wiki/Etapas#Produccion)
 * [Casos de usos](https://github.com/ordenezalejandro/VentaStockManager/wiki/Caso-de-Usos)
 > - [Osvaldo entra al sistema](https://github.com/ordenezalejandro/VentaStockManager/wiki/Caso-de-Usos#osvaldo-entra-al-sistema)
+> - [Caso de uso venta](https://github.com/ordenezalejandro/VentaStockManager/wiki/Caso-de-usa-para-venta)
+> - [Caso de uso Producto](https://github.com/ordenezalejandro/VentaStockManager/wiki/Caso-de-usa-para-producto)
+> -[Caso de uso Pedido](> - [Caso de uso Producto](https://github.com/ordenezalejandro/VentaStockManager/wiki/Caso-de-uso-para-pedido))
 * [Arquitectura](https://github.com/ordenezalejandro/VentaStockManager/wiki/Arquitectura)
  - [Codigo](https://github.com/ordenezalejandro/VentaStockManager/wiki/Codigo) 
 >> - [Estilo](https://blogs.upm.es/estudiaciencia/pep-8-la-guia-de-estilo-para-python/) Pep8
