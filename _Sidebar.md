@@ -1,4 +1,4 @@
-
+[
 
 ## [Indice](https://github.com/ordenezalejandro/VentaStockManager/wiki/Home)
 * [Description](https://github.com/ordenezalejandro/VentaStockManager/wiki/Descripcion)
@@ -32,3 +32,4 @@
 >> - [Reportes](https://github.com/ordenezalejandro/VentaStockManager/wiki/Reportes)
 
 * [Deploying](https://github.com/ordenezalejandro/VentaStockManager/wiki/Deploying)
+](https://github.com/ordenezalejandro/VentaStockManager/wiki/Caso-de-usa-para-producto)
