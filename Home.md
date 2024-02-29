@@ -11,6 +11,7 @@
 > - [Caso de uso venta](https://github.com/ordenezalejandro/VentaStockManager/wiki/Caso-de-uso-para-Venta)
 > - [Caso de uso Producto](https://github.com/ordenezalejandro/VentaStockManager/wiki/Caso-de-uso-para-Producto)
 > - [Caso de uso Pedido](https://github.com/ordenezalejandro/VentaStockManager/wiki/Caso-de-uso-Pedido)
+> - [Caso de uso Compra](https://github.com/ordenezalejandro/VentaStockManager/wiki/Caso-de-uso-Compra)
 * [Arquitectura](https://github.com/ordenezalejandro/VentaStockManager/wiki/Arquitectura)
  - [Codigo](https://github.com/ordenezalejandro/VentaStockManager/wiki/Codigo) 
 >> - [Estilo](https://blogs.upm.es/estudiaciencia/pep-8-la-guia-de-estilo-para-python/) Pep8
