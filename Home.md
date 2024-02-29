@@ -1,4 +1,4 @@
-
+Fecha de entrega. antes del 12 de marzo.
 
 ## [Indice](https://github.com/ordenezalejandro/VentaStockManager/wiki/Home)
 * [Description](https://github.com/ordenezalejandro/VentaStockManager/wiki/Descripcion)
